@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Thank You</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- Font elegan -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background: linear-gradient(145deg, #050505, #0d0d0d);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+    }
+
+    .wrap {
+      text-align: center;
+      max-width: 800px;
+      padding: 40px;
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      background: linear-gradient(90deg, #ffffff, #8ab4ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: glow 4s ease-in-out infinite;
+    }
+
+    .line {
+      width: 120px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #8ab4ff, transparent);
+      margin: 30px auto;
+      opacity: 0.7;
+    }
+
+    .tiktok-name {
+      font-size: 1.2rem;
+      font-weight: 500;
+      margin-bottom: 8px;
+      letter-spacing: 1px;
+    }
+
+    a {
+      font-size: 1rem;
+      color: rgba(255,255,255,0.6);
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    a:hover {
+      color: #8ab4ff;
+      text-shadow: 0 0 15px rgba(138,180,255,0.6);
+    }
+
+    @keyframes glow {
+      0%, 100% {
+        filter: drop-shadow(0 0 10px rgba(138,180,255,0.2));
+      }
+      50% {
+        filter: drop-shadow(0 0 25px rgba(138,180,255,0.6));
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrap">
+    <h1>Thanks sobat bro donasinya</h1>
+    <div class="line"></div>
+
+    <div class="tiktok-name">TikTok · bidzxy</div>
+    <a href="https://tiktok.com/@xxbuddxy" target="_blank">
+      tiktok.com/@xxbuddxy
+    </a>
+  </div>
+
+</body>
+</html>
